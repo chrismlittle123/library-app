@@ -5,7 +5,7 @@ project = "library-app"
 
 [extends]
 registry = "github:chrismlittle123/standards@standards-v7.0.0"
-rulesets = ["typescript-react-prototype"]
+ruleset = "typescript-react-prototype"
 
 # conform audits the pinned react-hooks rules only against these globs.
 [code.linting.eslint]
