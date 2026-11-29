@@ -2,12 +2,12 @@ import { redo, undo } from "@codemirror/commands";
 import { type EditorState, Transaction, type TransactionSpec } from "@codemirror/state";
 import { EditorView } from "@codemirror/view";
 import { useEffect, useRef, useState } from "react";
-import { HomeButton } from "./Navigation";
-import { MoveNote } from "./MoveNote";
-import { SaveQueue } from "./saveQueue";
+import { HomeButton } from "./navigation";
+import { MoveNote } from "./move-note";
+import { SaveQueue } from "./save-queue";
 import { insertLink, toggleLinePrefix, toggleWrap } from "./commands";
 import { loadMode, saveMode } from "./config";
-import { createEditorState, setMode, type Mode } from "./editorState";
+import { createEditorState, setMode, type Mode } from "./editor-state";
 import type { NoteRecord } from "./sync/store";
 import { displayName, isGenerated, leadingHeading, noteName } from "./library";
 

@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { HomeButton } from "./Navigation";
+import { HomeButton } from "./navigation";
 import { GitHubError, createGitHub, type RepoConfig } from "./sync/github";
 
 interface Props {

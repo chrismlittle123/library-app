@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test";
-import { FakeGitHub } from "./fakeGitHub";
+import { FakeGitHub } from "./fake-github";
 
 // The service worker would hide the app's requests from the fake GitHub.
 test.use({ serviceWorkers: "block" });

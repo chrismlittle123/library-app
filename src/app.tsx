@@ -1,14 +1,14 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { addRecent, clearRecent, loadConfig, loadRecent, saveConfig } from "./config";
-import { Editor } from "./Editor";
-import { Home } from "./Home";
-import { Review } from "./review/Review";
+import { Editor } from "./editor";
+import { Home } from "./home";
+import { Review } from "./review/review";
 import { clearCache } from "./review/storage";
-import { Settings } from "./Settings";
-import { Setup } from "./Setup";
+import { Settings } from "./settings";
+import { Setup } from "./setup";
 import type { RepoConfig } from "./sync/github";
 import { openStore, type NoteStore } from "./sync/store";
-import { useSync } from "./useSync";
+import { useSync } from "./use-sync";
 import { noteName, noteTitle } from "./library";
 
 /** Fit the app to the space above the keyboard, which iOS doesn't do for us. */

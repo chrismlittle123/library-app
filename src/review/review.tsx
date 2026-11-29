@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState, type ReactNode } from "react";
-import { HomeButton } from "../Navigation";
+import { HomeButton } from "../navigation";
 import { prettify } from "../library";
 import { createGitHub, type RepoConfig } from "../sync/github";
 import { publishSession } from "./api";
