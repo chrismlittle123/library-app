@@ -1,4 +1,4 @@
-import { SaveQueue } from "./saveQueue";
+import { SaveQueue } from "./save-queue";
 
 /** A save whose outcome the test decides, one call at a time. */
 function harness() {

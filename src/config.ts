@@ -1,4 +1,4 @@
-import type { Mode } from "./editorState";
+import type { Mode } from "./editor-state";
 import type { RepoConfig } from "./sync/github";
 
 const CONFIG_KEY = "vault:config";

@@ -1,9 +1,9 @@
 import { useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 import { NoteSearch } from "./search";
 import type { NoteRecord } from "./sync/store";
-import type { SyncStatus } from "./useSync";
-import { SectionIcon, hasSectionIcon } from "./sectionIcons";
-import { HomeButton } from "./Navigation";
+import type { SyncStatus } from "./use-sync";
+import { SectionIcon, hasSectionIcon } from "./section-icons";
+import { HomeButton } from "./navigation";
 import { displayName, dueMonthlyReview, isConflictCopy, listFolder, newNotePath, nextDiaryEntry, noteName } from "./library";
 
 const RECENT_SHOWN = 3;
